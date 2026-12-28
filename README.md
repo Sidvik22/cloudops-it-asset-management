@@ -35,7 +35,7 @@ The project uses a segmented AWS architecture to separate application hosting fr
 
 ### Architecture Diagram
 
-![CloudOps AWS Architecture](AWSCloudOpsArchitectureDiagrampng)
+![CloudOps AWS Architecture](AWS%20CloudOps%20Architecture%20Diagram.png)
 
 ## Technology Stack
 
